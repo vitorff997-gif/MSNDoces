@@ -30,11 +30,11 @@ const PRODUTOS = [
   { nome: "Beijinho de Coco", categoria: "Brigadeiros", preco: 1.99, unidade: "unidade", minimo: 4, imagem: "", bio: "Coco fresco, leite condensado e cravo por cima." },
   { nome: "Bolo de Pote Ninho", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Massa fofinha, creme de leite ninho." },
   { nome: "Bolo de Pote Brigadeiro", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de chocolate fofinho e cremoso, servido em pote." },
-  { nome: "Bolo de Pote Paçoca", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de brigadeiro de paçoca, servido no pote." }, 
-  { nome: "Banoffee", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio "Banoffe é um delicioso bolo com doce de leite e banana." },
-  { nome: "Bolo de pote Mousse de Limão", categoria: "Bolo no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de Mousse de limão, servido no pote." },
-  { nome: "Bolo de pote Mousse de Maracuja", categoria: "Bolo no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de Mousse de maracuja, servido no pote." },
-]
+  { nome: "Bolo de Pote Paçoca", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de brigadeiro de paçoca, servido no pote." },
+  { nome: "Banoffee", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Banoffee é um delicioso bolo com doce de leite e banana." },
+  { nome: "Bolo de Pote Mousse de Limão", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de mousse de limão, servido no pote." },
+  { nome: "Bolo de Pote Mousse de Maracujá", categoria: "Bolos no pote", preco: 11.99, unidade: "pote", minimo: 1, imagem: "", bio: "Bolo de mousse de maracujá, servido no pote." },
+];
 
      
 /* ==========================================================
