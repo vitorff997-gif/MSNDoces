@@ -9,7 +9,7 @@ const CONFIG = {
   diasFechados: [0],                            // 0 = domingo, 1 = segunda...
   datasBloqueadas: ["2026-12-25", "2027-01-01"], // AAAA-MM-DD (feriados, folgas)
   limiteDia: 10,               // máx. de pedidos por data (precisa da planilha)
-  pix: { chave: "38991638118", nome: "MSN DOCES GOURMET", cidade: "MONTES CLAROS", sinal: 0.5 }, // sem acentos, maiúsculas
+  pix: { chave: "38991638118", nome: "MSN DOCES GOURMET", cidade: "MONTES CLAROS", sinal: 1.0 }, // sem acentos, maiúsculas
   frete: { padrao: 6, bairros: { "Centro": 4, "Ibituruna": 8 } },  // R$ por bairro
   cupons: { MSN10: 0.10, BEMVINDO: 0.05 },      // código: desconto (0.10 = 10%)
   planilhaUrl: ""              // URL do Apps Script (veja apps-script/Code.gs)
